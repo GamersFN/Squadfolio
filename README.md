@@ -1,5 +1,5 @@
 # Squadfolio
-Squadfolio Is Going To Revolutionize The World - note - All Rights Reserved. -
+Squadfolio Is Going To Revolutionize The World - note - All Rights Reserved. - Squadfolio.org
 [Squadfolio.website.html](https://github.com/user-attachments/files/36677321/Squadfolio.website.html)
 <!doctype html>
 <html lang="en"><head>
